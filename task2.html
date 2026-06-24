@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Employee Details</h1>
+
+    <input type="text" id="eno" placeholder="Enter empno">
+    <br><br>
+
+    <input type="text" id="ename" placeholder="Enter empname">
+    <br><br>
+
+     <input type="text" id="timing" placeholder="Enter timing">
+    <br><br>
+
+    <button onclick="getData()">Login</button>
+     <h1 id="msg"></h1>
+     <script>
+     function getData()
+{
+    var msg = document.getElementById("msg");
+    var a = document.getElementById("eno");
+    var b = document.getElementById("ename");
+    var c = document.getElementById("timing");
+
+    var greeting = "";
+
+    if (c.value <12) {
+        greeting = "GOOD MORNING";
+    }
+    else if (c.value > 12) {
+        greeting = "GOOD AFTERNOON";
+    }
+    else {
+        greeting = "GOOD EVENING";
+    }
+
+    msg.innerHTML =
+        "<p>Hello " + b.value + greeting + "</p>" +
+        "<p>Emp No: " + a.value + "</p>" +
+        "<p>Emp Name: " + b.value + "</p>" +
+        "<p>Timing: " + c.value + "</p>";
+}
+     
+
+        </script>
+    </body>
+</html>
